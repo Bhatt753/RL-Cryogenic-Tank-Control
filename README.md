@@ -36,7 +36,7 @@ T = 1s       (time constant)
 
 ### RL Framework
 State:   [h(t), error(t), target]
-Action:  Qin in [0, 3] m3/s (10 discrete values)
+Action:  Qin in [0, 3] m3/s (10 discrete values  )
 Reward:  -|error|  (+10 bonus when error < 0.01m)
 
 ## Project Structure
